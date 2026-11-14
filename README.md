@@ -1,8 +1,7 @@
-$ cat > /tmp/profile-readme.md <<'EOF'
 <!-- PROFILE README — Tenente444596 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0b1f3a,100:00f5d4&height=190&section=header&text=PATRICK%20LOPES%20DE%20OLIVEIRA&fontSize=31&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Cloud%20%7C%20Artificial%20Intelligence&descAlignY=58&descSize=15&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0b1f3a,100:00f5d4&height=190&section=header&text=Tenente444596&fontSize=31&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20web%20%7C%20Inteligencia%20Artificial&descAlignY=58&descSize=15&animation=fadeIn" />
 </div>
 
 <div align="center">
@@ -24,6 +23,8 @@ $ cat > /tmp/profile-readme.md <<'EOF'
     <td width="55%" valign="top">
       <h2>◈ Sobre mim</h2>
       <p>Desenvolvedor web e lenda do Senac DF apaixonado por transformar ideias em experiências digitais rápidas, inteligentes e elegantes.</p>
+      <p>Especialista em hardware</p>
+      <p>Linguagens=</p>
       <p>Minha jornada combina desenvolvimento de software, dados e exploração contínua de novas tecnologias.</p>
       <p><b>Atualmente:</b> expandindo conhecimentos em arquitetura cloud e serviços AWS.</p>
     </td>
@@ -45,9 +46,10 @@ $ cat > /tmp/profile-readme.md <<'EOF'
   <tr>
     <td align="center" width="50%"><h3>▣ Desenvolvimento</h3>
       <img src="https://img.shields.io/badge/Java-050816?style=for-the-badge&logo=openjdk&logoColor=00f5d4" alt="Java"/> 
-      <img src="https://img.shields.io/badge/PHP-050816?style=for-the-badge&logo=php&logoColor=9b8cff" alt="PHP"/> 
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/> 
       <img src="https://img.shields.io/badge/JavaScript-050816?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript"/> 
-      <img src="https://img.shields.io/badge/Python-050816?style=for-the-badge&logo=python&logoColor=4dabf7" alt="Python"/>
+      <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Python"/>
+      <img src="" alt=""/>
     </td>
     <td align="center" width="50%"><h3>◫ Dados & infraestrutura</h3><img src="https://img.shields.io/badge/MySQL-050816?style=for-the-badge&logo=mysql&logoColor=00f5d4" alt="MySQL" /> <img src="https://img.shields.io/badge/AWS-050816?style=for-the-badge&logo=amazonwebservices&logoColor=ffb703" alt="AWS" /> </td>
   </tr>
