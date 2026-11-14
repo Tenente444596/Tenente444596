@@ -1,30 +1,71 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
+$ cat > /tmp/profile-readme.md <<'EOF'
+<!-- PROFILE README — Tenente444596 -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+Meu+Nome+é+Patrick+Lopes+de+Oliveira;Seja+Bem+vindo!+:%29)](https://git.io/typing-svg) 
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=Tenente444596&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Tenente444596 github stats"/> 
-  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tenente444596&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0b1f3a,100:00f5d4&height=190&section=header&text=PATRICK%20LOPES%20DE%20OLIVEIRA&fontSize=31&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Cloud%20%7C%20Artificial%20Intelligence&descAlignY=58&descSize=15&animation=fadeIn" />
 </div>
 
-### Main skills:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)&nbsp;
+<div align="center">
+  <a href="https://github.com/Tenente444596"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=850&lines=%3E_+OL%C3%81%2C+eu+sou+Patrick+Lopes+de+Oliveira%F0%9F%91%8B;%3E_+Construindo+solu%C3%A7%C3%B5es+com+tecnologia;%3E_+Seja+bem-vindo+ao+meu+universo+digital+%E2%9C%A6" alt="Mensagem de boas-vindas" /></a>
+</div>
 
+<br>
 
-### AI Tools & Assistants:
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2&labelColor=0D1117)&nbsp;
+<div align="center">
+  <a href="https://github.com/Tenente444596?tab=followers"><img src="https://img.shields.io/github/followers/Tenente444596?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=050816&color=00f5d4" alt="Seguidores" /></a>
+  <a href="https://github.com/Tenente444596?tab=repositories"><img src="https://img.shields.io/badge/OPEN%20SOURCE-00f5d4?style=for-the-badge&logo=github&logoColor=050816&labelColor=050816" alt="Open source" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Tenente444596&style=for-the-badge&color=00f5d4&label=PROFILE+VIEWS" alt="Visualizações do perfil" />
+</div>
 
-### Other Knowledge:
-![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![MySQL](https://img.shields.io/badge/-mysql-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
+<br>
 
-  
-### Studying in this moment:
-![AWS](https://img.shields.io/badge/-AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0D1117)&nbsp;
+<table align="center">
+  <tr>
+    <td width="55%" valign="top">
+      <h2>◈ Sobre mim</h2>
+      <p>Desenvolvedor web e lenda do Senac DF apaixonado por transformar ideias em experiências digitais rápidas, inteligentes e elegantes.</p>
+      <p>Minha jornada combina desenvolvimento de software, dados e exploração contínua de novas tecnologias.</p>
+      <p><b>Atualmente:</b> expandindo conhecimentos em arquitetura cloud e serviços AWS.</p>
+    </td>
+    <td width="45%" valign="top">
+      <h2>◉ Foco atual</h2>
+      <p>▸ Engenharia de software</p><p>▸ Integrações e automações</p><p>▸ Inteligência artificial</p><p>▸ Cloud computing</p><p>▸ Interfaces modernas</p>
+    </td>
+  </tr>
+</table>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+<br>
+
+<h2 align="center">⚡ Arsenal tecnológico</h2>
+<div align="center"><img src="https://skillicons.dev/icons?i=java,php,js,python,html,css,mysql,aws,github&theme=dark" alt="Tecnologias" /></div>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><h3>▣ Desenvolvimento</h3>
+      <img src="https://img.shields.io/badge/Java-050816?style=for-the-badge&logo=openjdk&logoColor=00f5d4" alt="Java"/> 
+      <img src="https://img.shields.io/badge/PHP-050816?style=for-the-badge&logo=php&logoColor=9b8cff" alt="PHP"/> 
+      <img src="https://img.shields.io/badge/JavaScript-050816?style=for-the-badge&logo=javascript&logoColor=f7df1e" alt="JavaScript"/> 
+      <img src="https://img.shields.io/badge/Python-050816?style=for-the-badge&logo=python&logoColor=4dabf7" alt="Python"/>
+    </td>
+    <td align="center" width="50%"><h3>◫ Dados & infraestrutura</h3><img src="https://img.shields.io/badge/MySQL-050816?style=for-the-badge&logo=mysql&logoColor=00f5d4" alt="MySQL" /> <img src="https://img.shields.io/badge/AWS-050816?style=for-the-badge&logo=amazonwebservices&logoColor=ffb703" alt="AWS" /> </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><h3>✦ Inteligência artificial</h3><img src="https://img.shields.io/badge/Google%20Gemini-050816?style=for-the-badge&logo=googlegemini&logoColor=8e75b2" alt="Google Gemini" /></td>
+    <td align="center" width="50%"><h3>◌ Aprendizado contínuo</h3><img src="https://img.shields.io/badge/Always%20Learning-050816?style=for-the-badge&logo=bookstack&logoColor=00f5d4" alt="Aprendizado contínuo" /></td>
+  </tr>
+</table>
+
+<br>
+
+<div align="center">
+  <h2>⌁ Conecte-se comigo</h2>
+  <a href="https://github.com/Tenente444596"><img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
+
+  <p><i>“O futuro é construído por quem transforma curiosidade em código.”</i></p>
+</div>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:0b1f3a,100:050816&height=120&section=footer" >
+</div>
