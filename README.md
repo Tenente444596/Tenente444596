@@ -30,7 +30,7 @@
       <h2>◈ Sobre mim</h2>
       <p>Desenvolvedor web e lenda do Senac DF apaixonado por transformar ideias em experiências digitais rápidas, inteligentes e elegantes.</p>
       <p>Especialista em hardware</p>
-      <p>Linguagens=Java | PHP | JavaScript | Python | html | CSS | MySQL</p>
+      <p>Linguagens=Java | PHP | JavaScript | Python | HTML | CSS | MySQL</p>
       <p>Minha jornada combina desenvolvimento de software, dados e exploração contínua de novas tecnologias.</p>
       <p><b>Atualmente:</b> expandindo conhecimentos em arquitetura cloud e serviços AWS.</p>
     </td>
@@ -85,12 +85,10 @@
 <br>
 
 <div align="center">
-  <h2>⌁ Conecte-se comigo</h2>
-  <a href="https://github.com/Tenente444596">
-    <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
-  </a>
-
   <p><i>“O futuro é construído por quem transforma curiosidade em código.”</i></p>
+  <p><i>De cara nova, com a mesma essência.</i></p>
+  <p><i>Novo visual, a mesma paixão pelo que fazemos.</i></p>
+  <p><i>Evoluir é preciso, encantar é a nossa meta.</i></p>
 </div>
 
 <div align="center">
