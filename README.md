@@ -1,80 +1,30 @@
-Olá! seja Bem Vindo sou o Tenente444596
-- 🔭 Desenvolvedor web ninja | Especialista em hardware
-- 🌱 Programador Java | PHP | Css | HTML | JavaScritp | Python
-- 😄 Pronomes: ele/dele
-- ⚡ Fun fact: Sou a Lenda do SENAC-DF
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
 
-<!-- HEADER FUTURISTA LUXUOSO -->
-<img width="100%" src="https://vercel.app"/>
-<img width="100%" src="https://vercel.app"/>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+Meu+Nome+é+Patrick+Lopes+de+Oliveira;Seja+Bem+vindo!+:%29)](https://git.io/typing-svg) 
 
-<!-- TYPING SVG CYBER-GOLD -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://herokuapp.com." alt="Typing SVG" />
-  </a>
+<div align="center">  
+  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=Tenente444596&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Tenente444596 github stats"/> 
+  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tenente444596&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
 </div>
 
-<br/>
+### Main skills:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)&nbsp;
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)&nbsp;
 
-<!-- DIVISOR LUXURY -->
-<p align="center">
-  <img src="https://shields.io" />
-</p>
 
-<!-- GITHUB STATS COM BORDAS DOURADAS E FUNDO OBSIDIAN -->
-<div align="center">
-  <img height="185px" src="https://vercel.app" alt="Tenente444596 GitHub Stats"/>
-  &nbsp;&nbsp;
-  <img height="185px" src="https://vercel.app" alt="Top Languages"/>
-</div>
+### AI Tools & Assistants:
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2&labelColor=0D1117)&nbsp;
 
-<br/>
+### Other Knowledge:
+![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
+![MySQL](https://img.shields.io/badge/-mysql-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)&nbsp;
 
-<!-- TECH STACK ARSENAL -->
-<div align="center">
-  <p>
-    <img src="https://shields.io" />
-  </p>
+  
+### Studying in this moment:
+![AWS](https://img.shields.io/badge/-AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0D1117)&nbsp;
 
-  <!-- MAIN SKILLS -->
-  <p>
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-  </p>
-
-  <!-- DATA & AI -->
-  <p>
-    <img src="https://shields.io" />
-    <img src="https://shields.io" />
-  </p>
-</div>
-
-<br/>
-
-<!-- CURRENTLY RESEARCHING / CLOUD -->
-<div align="center">
-  <p>
-    <img src="https://shields.io" />
-  </p>
-  <p>
-    <img src="https://shields.io" />
-  </p>
-</div>
-
-<br/>
-
-<!-- CONTRIBUTION GRAPH FUTURISTA -->
-<div align="center">
-  <img width="92%" src="https://vercel.app" alt="Contribution Graph"/>
-</div>
-
-<br/>
-
-<!-- FOOTER PREMIUM -->
-<img width="100%" src="https://vercel.app"/>
-<img width="100%" src="https://vercel.app"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
