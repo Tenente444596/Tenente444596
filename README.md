@@ -82,6 +82,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tenente444596&show_icons=true&locale=pt-br&hide_border=true&bg_color=07110C&title_color=39FF9E&icon_color=F5C542&text_color=CFE3D8" alt="Estatísticas">
+  
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tenente444596&layout=compact&langs_count=8&locale=pt-br&hide_border=true&bg_color=07110C&title_color=39FF9E&text_color=CFE3D8" alt="Linguagens usadas">
+</p>
+
 <br>
 
 <div align="center">
