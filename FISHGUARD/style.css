@@ -1,0 +1,399 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GLOBAIS - CYBER-LUXURY DIAMOND EDITION
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /* Fundo Aurora Hi-End: Escuro Profundo com Névoa de Ouro e Platina */
+    background: radial-gradient(circle at 10% 20%, rgba(18, 20, 26, 1) 0%, rgba(10, 11, 14, 1) 90%);
+    color: #f1f2f6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    gap: 40px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Efeito Glow Aurora de Fundo */
+body::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+    top: -10%;
+    left: -10%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   CONTAINERS ULTRA PREMIUM (GLASSMORPHISM & LUXURY BORDERS)
+   ========================================================================== */
+.container, .intro-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.03);
+    /* Efeito de Vidro Cristalino Lapidado */
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    box-shadow: 
+        0 25px 50px -12px rgba(0, 0, 0, 0.5),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1),
+        0 0 0 1px rgba(212, 175, 55, 0.15); /* Sutil reflexo de ouro */
+    padding: 50px;
+    width: 100%;
+    transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.container {
+    max-width: 1400px;
+}
+
+.intro-container {
+    max-width: 1400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* Efeito de Elevação ao Passar o Mouse */
+.container:hover, .intro-container:hover {
+    box-shadow: 
+        0 35px 60px -10px rgba(0, 0, 0, 0.7),
+        inset 0 1px 2px rgba(255, 255, 255, 0.2),
+        0 0 25px rgba(212, 175, 55, 0.2);
+    border-color: rgba(212, 175, 55, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   TIPOGRAFIA CRISTALINA E DE OURO REFINADO
+   ========================================================================== */
+h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    /* Gradiente Ouro Líquido 24k */
+    background: linear-gradient(135deg, #fff 30%, #f3e7be 60%, #d4af37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 10px rgba(212, 175, 55, 0.2);
+}
+
+h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #f3e7be; /* Ouro Champagne */
+    letter-spacing: 0.5px;
+}
+
+.intro-text, .instrucao {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #b5bfd1; /* Platina fosca */
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+/* ==========================================================================
+   SISTEMA DE ABAS (TABS STYLE LUXURY CONCIERGE)
+   ========================================================================== */
+.tabs {
+    display: flex;
+    margin-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.2);
+    padding: 6px;
+    border-radius: 14px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 14px;
+    background: none;
+    border: none;
+    font-size: 15px;
+    color: #8a99ad;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border-radius: 10px;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.tab-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tab-btn.active {
+    color: #111;
+    /* Gradiente Diamante Branco Prismático */
+    background: linear-gradient(135deg, #ffffff 0%, #f3e7be 50%, #d4af37 100%);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    font-weight: 800;
+}
+
+/* Controle de Exibição */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.6s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ==========================================================================
+   INPUTS E ELEMENTOS DE INTERAÇÃO (DIAMOND OUTLINES)
+   ========================================================================== */
+input[type="text"] {
+    width: 100%;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    font-size: 16px;
+    color: #fff;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #d4af37;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.4);
+    outline: none;
+}
+
+/* Botão de Ação Premium Executivo */
+.btn-acao {
+    width: 100%;
+    padding: 16px;
+    /* Gradiente de Ouro de Alta Joalheria */
+    background: linear-gradient(135deg, #f5e4ab 0%, #d4af37 50%, #aa801a 100%);
+    color: #0b0c10;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-acao:hover {
+    background: linear-gradient(135deg, #ffffff 0%, #f5e4ab 40%, #d4af37 100%);
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.4);
+    transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   ÁREA DE DROP DE ARQUIVOS (GOLD METALLIC DASHED)
+   ========================================================================== */
+.file-drop-area {
+    position: relative;
+    border: 2px dashed rgba(212, 175, 55, 0.4);
+    border-radius: 14px;
+    padding: 40px 20px;
+    text-align: center;
+    background: rgba(212, 175, 55, 0.02);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.file-drop-area:hover {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.04);
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+.file-msg {
+    font-size: 15px;
+    color: #b5bfd1;
+    font-weight: 500;
+}
+
+.file-drop-area input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   LOADER & SPINNER PREMIUM
+   ========================================================================== */
+.loader-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.loader-container p {
+    font-size: 14px;
+    color: #f3e7be;
+    margin-top: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    animation: pulsar 1.5s infinite ease-in-out;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(212, 175, 55, 0.1);
+    border-top: 3px solid #d4af37; /* Linha de rotação em ouro */
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+    animation: girar 0.8s linear infinite;
+}
+
+/* ==========================================================================
+   CAIXAS DE RESULTADO (MÉDICAS / SEGURANÇA EM LUXO VIBRANTE)
+   ========================================================================== */
+.result {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+    font-size: 15px;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+/* Esmeralda Premium */
+.safe {
+    background: rgba(16, 185, 129, 0.1);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+}
+
+/* Rubi / Granada Imperial */
+.danger {
+    background: rgba(239, 68, 68, 0.1);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.1);
+}
+
+/* ==========================================================================
+   ILUSTRAÇÃO E SEÇÕES INFORMATIVAS
+   ========================================================================== */
+.illustration-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    /* Fundo de brilho platina central */
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, transparent 75%);
+    height: 350px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.avatar-placeholder {
+    width: 130px;
+    height: 130px;
+    /* Gradiente da Joia Central */
+    background: linear-gradient(135deg, #d4af37 0%, #aa801a 100%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0b0c10;
+    font-weight: 900;
+    font-size: 1.5rem;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+    border: 4px solid rgba(255, 255, 255, 0.1);
+}
+
+.divisor {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin: 40px 0 30px 0;
+}
+
+.lista-finalidade {
+    padding-left: 24px;
+}
+
+.lista-finalidade li {
+    font-size: 15px;
+    color: #b5bfd1;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Marcador de lista customizado em ouro */
+.lista-finalidade li::marker {
+    color: #d4af37;
+}
+
+/* ==========================================================================
+   ANIMAÇÕES E RESPONSIVIDADE
+   ========================================================================== */
+@keyframes girar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes pulsar {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 992px) {
+    .container, .intro-container {
+        padding: 30px;}
+    }
+
+@media (max-width: 768px) {
+    body {padding: 20px 12px;
+        gap: 25px;}
+}
+
+.intro-container {
+    grid-template-columns: 1fr;
+    gap: 30px;}
+
+.illustration-side {
+    height: 220px;}
+
+h1 {
+    font-size: 1.8rem;
+}

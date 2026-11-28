@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Segurança - Link Checker</title>
+    <!-- VÍNCULO COM O ARQUIVO CSS EXTERNO -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BLOCO SUPERIOR: O QUE O VERIFICADOR FAZ (Fica em cima) -->
+<<div class="intro-container">
+    <!-- Lado Esquerdo: Área reservada para a imagem/ilustração -->
+    <div class="illustration-side">
+        <img src="images.png" alt="Descrição da imagem">
+    </div>
+
+    <!-- Lado Direito: Conteúdo de Texto -->
+    <br><div class="content-side"><br>
+        <br><h1>O que o Verificador de Links faz?</h1><br>
+        
+        <p class="intro-text">
+            O Link Checker é uma ferramenta de verificação de URLs criada para te ajudar a evitar lugares perigosos na internet, incluindo sites falsos, páginas que hospedam malware, golpes, repositórios de spam e sites de phishing.
+        </p><br>
+
+        <div class="feature-box">
+            <h2>Evite ataques de phishing</h2>
+            <p>
+                Recebeu um e-mail ou mensagem de texto suspeita? Verifique o link antes de clicar: isso reduz muito as chances de você cair em um ataque de phishing.
+            </p><br>
+        </div>
+
+        <div class="feature-box">
+            <h2>Bloqueie sites maliciosos</h2>
+            <p>
+                Alguns sites estão repletos de malwares que aguardam para serem baixados e executados no seu dispositivo. O Verificador de Links informa você sobre isso antes que seja tarde demais.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- BLOCO INFERIOR: SEU CONTAINER DE VERIFICAÇÃO COM ABAS (Fica embaixo) -->
+<div class="container">
+    <h1>Verificador de Segurança</h1>
+    
+    <!-- ABAS DE NAVEGAÇÃO -->
+    <div class="tabs">
+        <button class="tab-btn active" onclick="alternarAba(event, 'aba-link')">Verificar Link</button>
+        <button class="tab-btn" onclick="alternarAba(event, 'aba-arquivo')">Verificar Arquivo</button>
+    </div>
+
+    <!-- CONTEÚDO: VERIFICADOR DE LINK -->
+    <div id="aba-link" class="tab-content active">
+        <p class="instrucao">Insira a URL abaixo para analisar possíveis fraudes na estrutura do link:</p>
+        <input type="text" id="urlInput" placeholder="https://exemplo.com">
+        <button class="btn-acao" onclick="verificarLink()">Analisar Link</button>
+    </div>
+
+    <!-- CONTEÚDO: VERIFICADOR DE ARQUIVOS -->
+    <div id="aba-arquivo" class="tab-content">
+        <p class="instrucao">Selecione um arquivo para analisar a extensão e identificar riscos potenciais:</p>
+        <div class="file-drop-area">
+            <span class="file-msg">Clique para selecionar ou arraste o arquivo aqui</span>
+            <input type="file" id="fileInput" onchange="verificarArquivo()">
+        </div>
+    </div>
+    
+    <!-- BLCO DO LOADER (ANIMAÇÃO DE CARREGAMENTO) -->
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+        <p>Realizando varredura de segurança de alta precisão...</p>
+    </div>
+
+    <!-- CAIXA DE RESULTADO ÚNICA -->
+    <div id="resultBox" class="result"></div>
+
+    <!-- SEÇÃO EXPLICATIVA (FINALIDADE) -->
+    <hr class="divisor">
+    
+    <section class="info-section">
+        <h2>O que é esta ferramenta?</h2>
+        <p>É uma central de análise digital desenvolvida para checar a procedência de links e a segurança de arquivos antes que você interaja com eles ou faça downloads perigosos.</p>
+        
+        <h2>Qual é a sua finalidade?</h2>
+        <p>A principal finalidade é **prevenir infecções por malware e ataques de phishing**. Ela ajuda você a:</p>
+        <ul class="lista-finalidade">
+            <li><strong>Detectar links clones:</strong> Identifica se a URL tenta imitar um site famoso de bancos ou redes sociais.</li>
+            <li><strong>Bloquear arquivos executáveis disfarçados:</strong> Alerta sobre extensões perigosas (como scripts ocultos) que podem assumir o controle do seu sistema.</li>
+            <li><strong>Navegação preventiva:</strong> Permite avaliar riscos digitais no dia a dia de forma rápida e visual.</li>
+        </ul>
+    </section>
+</div>
+
+<section class="info-section">
+        <h2>Conheça os principais golpes da internet e saiba como se proteger</h2>
+        <p>É uma central de análise digital desenvolvida para checar a procedência de links e a segurança de arquivos antes que você interaja com eles ou faça downloads perigosos.</p><br>
+        
+        <h2>Principais tipos de golpes da internet e como se proteger deles</h2>
+        <p>Somente em  2023, os golpes online tiveram um aumento de 35% em relação ao ano anterior, segundo dados da Associação de Dados Pessoais e Consumidor. Por isso, confira quais são os principais tipos e saiba como se proteger das tentativas de fraudes.</p><br>
+        
+        <ul class="lista-finalidade">
+            <li><strong>1. Phishing</strong></li>
+            <img src="phishing.png" alt="Descrição da imagem" width="790" height="790">
+            <p>O phishing é um dos golpes da internet mais comuns. Para aplicá-lo, os criminosos enviam e-mails ou mensagens de texto se passando por empresas reais. Nessas mensagens, eles podem pedir para que a pessoa faça o download de um arquivo ou acesse um determinado link.
+                Quando o usuário faz isso, os criminosos passam a ter acesso ao dispositivo da vítima e podem roubar dados sensíveis, como números de documentos e do cartão de crédito. Outra forma de aplicar o phishing é enviando uma mensagem para o indivíduo, como se fosse uma empresa idônea, solicitando que ele informe alguns dados pessoais e bancários.</p><br>
+            <li><strong>2. Pharming</strong></li>
+            <img src="pharming.png" alt="Descrição da imagem" width="790" height="790">
+            <p>O pharming é a combinação dos termos phishing e farming. Os criminosos que aplicam esse golpe redirecionam os usuários para sites fraudulentos com o objetivo de roubar os dados dessas pessoas. 
+                Muitos desses sites se passam por páginas de empresas reais. Para fazê-los, os criminosos alteram os registros DNS do site falso ou instalam um malware no dispositivo da vítima que redireciona automaticamente para essas páginas.</p><br>
+            <li><strong>3. Vishing</strong></li>
+            <img src="vishing.png" alt="Descrição da imagem" width="790" height="790">
+            <p>O vishing é um golpe que utiliza a voz para enganar a pessoa. Nesse caso, o bandido entra em contato com a vítima, ou induz ela a ligar para ele por meio de mensagens fraudulentas, para obter dados sensíveis dessa pessoa. Geralmente, o golpista se passa por um representante de uma empresa idônea.</p><br>
+            <li><strong>4. Smishing</strong></li>
+            <img src="smishing.png" alt="Descrição da imagem" width="790" height="790">
+            <p>Também conhecido como phishing por SMS, o smishing é um golpe financeiro aplicado por meio de mensagens de textos enviadas para dispositivos móveis. Nesse caso, o golpista se passa por uma pessoa ou uma empresa legítima para aplicar a fraude.
+                Assim como ocorre no phishing, no smishing os criminosos solicitam que a vítima acesse um determinado link. Ao fazer isso, o usuário possibilita que o golpista tenha acesso ao seu dispositivo e consiga coletar os seus dados.
+                Em posse dessas informações, o golpista pode vazar dados sensíveis, cometer fraudes de identidade e até roubar diretamente da conta bancária da vítima.</p><br>
+            <li><strong>5. Golpes em redes sociais</strong></li>
+            <img src="sociais.png" alt="Descrição da imagem" width="790" height="790">
+            <p>Há vários tipos de golpes que podem ser aplicados nas redes sociais. Um dos mais conhecidos é quando o criminoso consegue o acesso à conta de uma pessoa e começa a pedir dinheiro para os seguidores dela ou a vender produtos inexistentes.
+                Outro golpe comum acontece quando uma pessoa afirma que consegue multiplicar o dinheiro da vítima e pede para que ela envie uma determinada quantia para que ele possa fazer isso. Quando recebe a transferência, o criminoso desaparece.
+                Entre os principais golpes da internet aplicados nas redes sociais também estão as vendas falsas, phishing e pharming.</p><br>
+            <li><strong>6. Golpes do Pix</strong></li>
+            <img src="pix.png" alt="Descrição da imagem" width="790" height="790">
+            <p>Entre os golpes financeiros mais comuns no Brasil está o golpe do Pix, que pode ser feito de diferentes maneiras. Uma das mais comuns é quando o golpista falsifica o comprovante do Pix feito pela pessoa, colocando um número inferior ao combinado, e pede para ela enviar o valor correto.
+                Outro golpe muito praticado é o da venda falsa de produtos por pagamento via Pix. Nesse caso, a cobrança é emitida antes do recebimento de um produto. Porém, a mercadoria não existe, e após a compensação o criminoso desaparece. 
+                Há também golpistas que se passam por atendentes bancários e entram em contato com a vítima para, supostamente, auxiliá-la a criar uma chave Pix. Mas, na verdade, o processo é feito para roubar os dados dessa pessoa.
+                Também é possível aplicar esse tipo de fraude usando um QR Code falso. Por exemplo, o criminoso pode fazer download de um vídeo de empresas idôneas ou instituições de caridade que pedem doações, colocar um novo QR Code e divulgar o material para receber o dinheiro que deveria ir para outras pessoas. 
+                Um golpe do Pix muito disseminado nas redes sociais acontece por meio da divulgação de informações falsas sobre uma suposta falha no Pix. A mensagem diz que, se as pessoas transferirem um valor específico para uma determinada chave, elas receberão mais dinheiro de volta. Na prática, o que acontece é que o golpista fica com o dinheiro e desaparece.</p><br>  
+            <li><strong>7. Golpes de e-commerce</strong></li>
+            <img src="ecommerce.png" alt="Descrição da imagem" width="790" height="790">
+            <p>Os golpes de e-commerce podem ser aplicados tanto por estabelecimentos fraudulentos quanto por compradores que utilizam dados falsos ou roubados. Uma fraude bastante comum é a do e-commerce falso, na qual o golpista cria uma loja virtual falsa com o objetivo de roubar os dados dos usuários. 
+            Outro crime desse tipo que pode ser cometido até em plataformas conhecidas, como Mercado Livre e OLX, é o uso de anúncios de terceiros para negociar determinados bens. Caso a vítima caia no golpe, ela pagará pelo produto e nunca vai receber a mercadoria comprada.</p><br>  
+            <li><strong>8. Golpes do WhatsApp</strong></li>
+            <img src="zap.png" alt="Descrição da imagem" width="790" height="790">
+            <p>O WhatsApp é um dos alvos preferidos dos cibercriminosos. As fraudes mais conhecidas envolvendo esse aplicativo são a clonagem e o novo número. 
+            A clonagem pode ser feita de várias formas, e uma delas é quando o golpista tem acesso ao código de 6 dígitos enviado à vítima por mensagem de texto. Para conseguir o número, ele pode se passar por atendente de suporte técnico ou até mesmo de setores de cobranças.
+            Outra maneira é enviando links maliciosos e contendo vírus em mensagens com promoções, que levam a pessoa até páginas falsas que solicitam informações através do preenchimento de formulários.
+            Já o golpe do novo número ocorre quando o cibercriminoso já está com os números da sua agenda telefônica. Ele então cria uma nova conta no WhatsApp, se apropria da sua foto e envia mensagens pedindo dinheiro para os contatos, dizendo que está com um novo número.</p><br>
+            <li><strong>9. Golpe do suporte técnico falso</strong></li>
+            <img src="suporte.png" alt="Descrição da imagem" width="790" height="790">
+            <p>Para aplicar esse golpe, os cibercriminosos abordam a vítima se passando por funcionários de grandes empresas via WhatsApp, ligação ou e-mail. 
+            Independente da forma de contato, algumas características são as mesmas neste tipo de crime, como solicitar uma ação com uma certa urgência e sempre pedir a confirmação de muitos dados.</p><br>
+        </ul>
+    </section>
+</div>
+
+<!-- VÍNCULO COM O ARQUIVO JAVASCRIPT EXTERNO -->
+<script src="script.js"></script>
+</body>
+</html>
